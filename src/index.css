@@ -867,6 +867,61 @@ a.island-tab-on, a.island-tab-on:hover { color: var(--color-accent); }
 }
 .mini-burst { animation: mini-burst 900ms ease-out forwards; }
 
+.pb-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  pointer-events: none;
+  overflow: hidden;
+}
+.pb-svg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: block;
+  overflow: visible;
+}
+.pb-cursor {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.pb-cursor svg { display: block; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.65)); }
+.pb-tag,
+.pb-chip {
+  position: absolute;
+  left: 16px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  padding: 1px 5px;
+  background: color-mix(in srgb, var(--color-ground) 86%, transparent);
+  border: 1px solid;
+  white-space: nowrap;
+}
+.pb-tag { top: 16px; }
+.pb-chip { top: 34px; }
+.pb-flip .pb-tag,
+.pb-flip .pb-chip { left: auto; right: 16px; }
+.pb-ghost { opacity: 0; pointer-events: none; }
+.pb-build { pointer-events: none; }
+.pb-no-fill { background-color: transparent !important; background-image: none !important; }
+.pb-no-stroke { border-color: transparent !important; }
+.pb-no-corners::before,
+.pb-no-corners::after { opacity: 0 !important; }
+.pb-no-stroke.hero-plate::before { opacity: 0; }
+.pb-part { opacity: 0; }
+.pb-on { opacity: 1; }
+.pb-hot { outline: 1px solid var(--color-accent); outline-offset: 2px; }
+.pb-ants { animation: pb-ants 420ms linear infinite; }
+@keyframes pb-ants { to { stroke-dashoffset: -18; } }
+.boot-gone { animation: boot-pop 280ms ease forwards; }
+@keyframes boot-pop { to { opacity: 0; transform: scale(0.9); } }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;

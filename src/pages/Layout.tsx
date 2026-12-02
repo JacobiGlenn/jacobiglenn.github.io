@@ -1,5 +1,6 @@
 import { Atmosphere, SideChrome } from '@/components/site/Atmosphere'
 import { HudNav } from '@/components/site/HudNav'
+import { PageBuild } from '@/components/site/PageBuild'
 import { ScrollMemory } from '@/components/site/ScrollMemory'
 import { Outlet } from 'react-router-dom'
 
@@ -7,6 +8,7 @@ export function Layout() {
   return (
     <div className="relative min-h-dvh bg-[var(--color-ground)] text-[var(--color-ink)]">
       <ScrollMemory />
+      <PageBuild />
       <a className="skip-link" href="#content">Skip to content</a>
       <Atmosphere />
       <HudNav />
