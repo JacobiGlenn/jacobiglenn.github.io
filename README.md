@@ -1,6 +1,6 @@
 # jacobiglenn.com
 
-[![Architecture diagram of jacobiglenn/jacobiglenn.github.io](https://gitdiagram.com/jacobiglenn/jacobiglenn.github.io/diagram.png)](https://gitdiagram.com/jacobiglenn/jacobiglenn.github.io?utm_source=readme&utm_medium=picture)
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/jacobiglenn/jacobiglenn.github.io?utm_source=readme&utm_medium=badge)
 
 Portfolio for Jacobi Glenn. A short boot splash plays, then you land on the main site (Home, Designer / Developer portfolios, Work Experience, Blog). The old command terminal is gone.
 
