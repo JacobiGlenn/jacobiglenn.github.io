@@ -1,5 +1,7 @@
 # jacobiglenn.com
 
+[![Architecture diagram of jacobiglenn/jacobiglenn.github.io](https://gitdiagram.com/jacobiglenn/jacobiglenn.github.io/diagram.png)](https://gitdiagram.com/jacobiglenn/jacobiglenn.github.io?utm_source=readme&utm_medium=picture)
+
 Portfolio for Jacobi Glenn. A short boot splash plays, then you land on the main site (Home, Designer / Developer portfolios, Work Experience, Blog). The old command terminal is gone.
 
 **Stack:** Vite + React, still static, still free on GitHub Pages. No extra hosting cost. Visitors get a `dist/` folder of HTML/JS/CSS, same as before — the build is just how the site is assembled.
